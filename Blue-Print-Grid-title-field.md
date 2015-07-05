@@ -11,7 +11,7 @@ Some users use the title field for communication with the editor, f.e. to give t
 
 * titles of structural grids should be hidden by default (can be done with the new content element wizard)
 * titles of structural grids can be enabled with the header type selector
-* an upgrade wizard can easy the transition of the header field from default to hidden
+* an upgrade wizard can easily do the transition of the header field from default to hidden
 
 ### Pro
 
@@ -21,5 +21,7 @@ Some users use the title field for communication with the editor, f.e. to give t
 ### Contra
 
 * breaking change
+* headers can be used on all elements (even those, that must not have a header)
 * users who changed that might get some hidden captions
 * a structural-element would become a content-element as well
+* It is not clearly defined, where headers will appear as soon as they are "activated" by an editor, so they might break Bootstrap structures
