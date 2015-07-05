@@ -15,11 +15,11 @@ Some users use the title field for communication with the editor, f.e. to give t
 
 ## Special cases:
 
-###column
+###column / modal
 
 * header should be rendered in the column
 
-### row
+### row / container / carousell
 
 * headers should be rendered before the row
 
