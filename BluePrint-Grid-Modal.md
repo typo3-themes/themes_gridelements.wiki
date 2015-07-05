@@ -14,7 +14,7 @@ Each element is structured in the following way:
 * __header__ -> string
 * __trigger__ -> typ collection of content element
 * __body__ -> typ collection of content element
-* __footer__  -> typ collection of content element
+* __footer__  -> typ collection of content element, just type button
 
 The header is rendered as Title of the modal window.
 
