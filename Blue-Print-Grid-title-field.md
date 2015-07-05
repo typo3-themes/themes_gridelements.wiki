@@ -5,7 +5,7 @@ Some gridelements render the title field, most do not.
 The gridelements that are rendering the field usually need a header to be fully working, i.e. you will need a header for modal to be labelled correctly.
 The gridelements that don't render the field are usually not supposed to do it, i.e. there must be no header directly within a "row" element unless there is a "column" element that will contain that header.
 
-Some users use the title field for communication with the editor, f.e. to give the structure a name.
+Some users use the title field for communication with the editor, f.e. to give the structure a name, that is visible in the backend only.
 
 ## Ideas
 
