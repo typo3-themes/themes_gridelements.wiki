@@ -19,10 +19,12 @@ Some users use the title field for communication with the editor, f.e. to give t
 ###column / modal
 
 * header should be rendered in the column
+* a header within a column should be done with a header element
 
 ### row / container / carousell
 
 * headers should be rendered before the row
+* but if they are rendered before the grid element, they will not get any of the variants, behaviours and responsiv settings, since these are applied via CSS classes of that grid element.
 
 ## Diskssion
 
