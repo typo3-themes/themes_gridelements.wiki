@@ -19,3 +19,4 @@ Some users use the title field for communication with the editor, f.e. to give t
 
 * breaking change
 * users who changed that might get some hidden captions
+* a structural-element would become a content-element as well
