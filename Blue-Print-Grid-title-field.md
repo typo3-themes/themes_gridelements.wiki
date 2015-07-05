@@ -12,6 +12,7 @@ Some users use the title field for communication with the editor, f.e. to give t
 * titles of structural grids should be hidden by default (can be done with the new content element wizard)
 * titles of structural grids can be enabled with the header type selector
 * an upgrade wizard can easily do the transition of the header field from default to hidden
+* title fieldis hidden if not rendered
 
 ## Special cases:
 
