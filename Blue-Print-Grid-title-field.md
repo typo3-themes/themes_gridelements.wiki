@@ -13,6 +13,19 @@ Some users use the title field for communication with the editor, f.e. to give t
 * titles of structural grids can be enabled with the header type selector
 * an upgrade wizard can easily do the transition of the header field from default to hidden
 
+## Special cases:
+
+###column
+
+* header should be rendered in the column
+
+### row
+
+* headers should be rendered before the row
+
+## Diskssion
+
+Please use the lines below for collecting pro and contra
 ### Pro
 
 * typical and consistent behaviour for all elements
