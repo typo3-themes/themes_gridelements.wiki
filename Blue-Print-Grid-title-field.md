@@ -1,3 +1,7 @@
+Onging discussion:
+
+After some discussion we just may change the header fields label to ensure, that noone will use it as header field actually, if it is not rendered. This includes removing the style attributes in the header palette.
+
 # Current State
 
 Some gridelements render the title field, most do not.
